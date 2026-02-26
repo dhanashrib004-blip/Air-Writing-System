@@ -1,0 +1,18 @@
+Gesture / Key	Action
+Two fingers up	Draw
+Touch top blue box	Blue color
+Touch top green box	Green
+Touch top red box	Red
+C	Clear
+S	Save Image
+T	Convert to Text
+Q	Quit
+
+| Package   | Version |
+| --------- | ------- |
+| numpy     | 1.24.3  |
+| pandas    | 1.5.3   |
+| opencv    | 4.8.1   |
+| mediapipe | 0.10.9  |
+
+
